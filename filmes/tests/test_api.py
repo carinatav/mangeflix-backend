@@ -7,6 +7,11 @@ from filmes.services import normalizar_item_json_professor
 
 
 class FilmesApiTests(APITestCase):
+    def test_filmes_novos_no_catalogo(self):
+        titulos = set(Filme.objects.values_list("titulo", flat=True))
+        self.assertIn("Se Beber, Não Case!", titulos)
+        self.assertNotIn("Matrix", titulos)
+
     def test_catalogo_tem_pelo_menos_10_filmes(self):
         resposta = self.client.get("/api/filmes/")
         self.assertEqual(resposta.status_code, status.HTTP_200_OK)
@@ -16,7 +21,9 @@ class FilmesApiTests(APITestCase):
             self.assertIn(campo, primeiro)
 
     def test_imagem_relativa_vira_url_absoluta(self):
-        filme = Filme.objects.get(titulo="Matrix")
+        filme = Filme.objects.create(
+            titulo="Filme Local", ano_lancamento=2024, imagem="/static/filmes/posters/local.png"
+        )
         resposta = self.client.get(f"/api/filmes/{filme.id}/")
         self.assertTrue(resposta.data["imagem"].startswith("http://testserver/static/"))
 

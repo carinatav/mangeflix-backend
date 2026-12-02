@@ -63,48 +63,48 @@
     "imagem": "https://br.web.img2.acsta.net/pictures/23/05/16/22/53/0156803.jpg"
   },
   {
-    "titulo": "Toy Story",
-    "sinopse": "Os brinquedos de Andy ganham vida quando ninguém está olhando, e o cowboy Woody sente ciúmes do novo astronauta Buzz Lightyear.",
-    "genero": "Animação, Comédia",
-    "ano_lancamento": 1995,
-    "duracao": "1h21min",
-    "nota": 4.8,
-    "imagem": "/static/filmes/posters/toy-story.png"
+    "titulo": "Se Beber, Não Case!",
+    "sinopse": "Dois dias antes do casamento de Doug, ele e três amigos vão a Las Vegas para uma despedida de solteiro. Na manhã seguinte, ninguém lembra de nada, há um tigre no banheiro e o noivo sumiu.",
+    "genero": "Comédia",
+    "ano_lancamento": 2009,
+    "duracao": "1h40min",
+    "nota": 4.5,
+    "imagem": "https://m.media-amazon.com/images/M/MV5BNDI2MzBhNzgtOWYyOS00NDM2LWE0OGYtOGQ0M2FjMTI2NTllXkEyXkFqcGc@._V1_SX600.jpg"
   },
   {
-    "titulo": "Interestelar",
-    "sinopse": "Com a Terra à beira do colapso, um grupo de astronautas atravessa um buraco de minhoca em busca de um novo lar para a humanidade.",
-    "genero": "Ficção científica, Drama",
-    "ano_lancamento": 2014,
-    "duracao": "2h49min",
-    "nota": 4.9,
-    "imagem": "/static/filmes/posters/interestelar.png"
+    "titulo": "Para Todos os Garotos que Já Amei",
+    "sinopse": "As cartas secretas que Lara Jean escreveu para cada garoto por quem já se apaixonou são enviadas sem querer, e ela inventa um namoro de mentira com Peter para escapar da confusão.",
+    "genero": "Romance, Comédia",
+    "ano_lancamento": 2018,
+    "duracao": "1h39min",
+    "nota": 4.3,
+    "imagem": "https://m.media-amazon.com/images/M/MV5BMjQ3NjM5MTAzN15BMl5BanBnXkFtZTgwODQzMDAwNjM@._V1_SX600.jpg"
   },
   {
-    "titulo": "O Rei Leão",
-    "sinopse": "O jovem leão Simba foge após a morte do pai e precisa aceitar seu destino para retomar seu lugar como rei.",
-    "genero": "Animação, Musical",
-    "ano_lancamento": 1994,
-    "duracao": "1h28min",
-    "nota": 4.9,
-    "imagem": "/static/filmes/posters/o-rei-leao.png"
+    "titulo": "After",
+    "sinopse": "Tessa chega à faculdade com a vida toda planejada, até conhecer o misterioso e rebelde Hardin, que a faz repensar tudo o que achava saber sobre si mesma.",
+    "genero": "Romance, Drama",
+    "ano_lancamento": 2019,
+    "duracao": "1h46min",
+    "nota": 3.8,
+    "imagem": "https://m.media-amazon.com/images/M/MV5BNjEyMjhmODItNWI2Zi00ODBiLWExNWItYjgwYWIzNjJhODI5XkEyXkFqcGc@._V1_SX600.jpg"
   },
   {
-    "titulo": "Matrix",
-    "sinopse": "O hacker Neo descobre que a realidade é uma simulação controlada por máquinas e se junta à resistência humana.",
-    "genero": "Ação, Ficção científica",
-    "ano_lancamento": 1999,
-    "duracao": "2h16min",
-    "nota": 4.7,
-    "imagem": "/static/filmes/posters/matrix.png"
+    "titulo": "Minha Culpa",
+    "sinopse": "Noah se muda para a mansão do novo marido da mãe e conhece Nick, o meio-irmão encrenqueiro. Entre corridas ilegais e segredos, os dois se apaixonam às escondidas.",
+    "genero": "Romance, Drama",
+    "ano_lancamento": 2023,
+    "duracao": "1h57min",
+    "nota": 4.0,
+    "imagem": "https://m.media-amazon.com/images/M/MV5BNTI4ZWQ5YjYtMmYwMy00OWFmLWFmNDYtZGNlNWMxNTllZjc4XkEyXkFqcGc@._V1_SX600.jpg"
   },
   {
-    "titulo": "Divertida Mente",
-    "sinopse": "As emoções de Riley — Alegria, Tristeza, Raiva, Medo e Nojinho — tentam guiá-la durante a mudança para uma nova cidade.",
-    "genero": "Animação, Família",
-    "ano_lancamento": 2015,
-    "duracao": "1h35min",
-    "nota": 4.6,
-    "imagem": "/static/filmes/posters/divertida-mente.png"
+    "titulo": "Todos Menos Você",
+    "sinopse": "Depois de um primeiro encontro perfeito que termina mal, Bea e Ben se reencontram num casamento na Austrália e decidem fingir que são um casal.",
+    "genero": "Comédia romântica",
+    "ano_lancamento": 2023,
+    "duracao": "1h43min",
+    "nota": 4.2,
+    "imagem": "https://m.media-amazon.com/images/M/MV5BZWUxYTFhMzItMmE0ZC00ODgzLTkwZWItOGUwMTI1YjQwMDJjXkEyXkFqcGc@._V1_SX600.jpg"
   }
 ]

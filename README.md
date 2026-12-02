@@ -87,7 +87,7 @@ filmes/
   management/commands/importar_filmes.py
   migrations/0002_carregar_filmes.py   (carga inicial)
   dados/filmes_seed.json
-  static/filmes/posters/               (pôsteres dos filmes extras)
+  migrations/0003_troca_filmes_extras.py
   tests/
 .github/workflows/ci.yml   testes em master/dev + build na master
 ```
