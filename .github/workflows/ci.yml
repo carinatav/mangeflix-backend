@@ -1,0 +1,49 @@
+name: CI/CD Backend
+
+on:
+  push:
+    branches: [master, dev]
+  pull_request:
+    branches: [master, dev]
+
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    env:
+      DJANGO_SECRET_KEY: ${{ secrets.DJANGO_SECRET_KEY || 'chave-somente-para-ci' }}
+      DJANGO_DEBUG: "False"
+      DJANGO_ALLOWED_HOSTS: "localhost,127.0.0.1,testserver"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Verificar migrações pendentes
+        run: python manage.py makemigrations --check --dry-run
+      - name: Checagem de deploy
+        run: python manage.py check
+      - name: Testes unitários
+        run: python manage.py test -v 2
+
+  build:
+    # "CD": gera o pacote pronto para deploy apenas na branch de produção (master)
+    needs: testes
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python manage.py collectstatic --noinput
+        env:
+          DJANGO_SECRET_KEY: build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mangeflix-backend
+          path: |
+            .
+            !.git

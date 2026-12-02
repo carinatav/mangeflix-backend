@@ -1,0 +1,110 @@
+[
+  {
+    "titulo": "A Viagem de Chihiro",
+    "sinopse": "Durante uma mudança, a pequena Chihiro entra em um mundo de espíritos e precisa trabalhar em uma casa de banhos para salvar os pais, transformados em porcos.",
+    "genero": "Animação, Fantasia",
+    "ano_lancamento": 2004,
+    "duracao": "2 horas",
+    "nota": 5.0,
+    "imagem": "https://br.web.img3.acsta.net/pictures/210/527/21052756_20131024195513383.jpg"
+  },
+  {
+    "titulo": "Ponyo",
+    "sinopse": "Uma peixinha mágica deseja se tornar humana após fazer amizade com Sosuke, um garoto que vive à beira-mar.",
+    "genero": "Animação, Aventura",
+    "ano_lancamento": 2006,
+    "duracao": "2.3 horas",
+    "nota": 3.0,
+    "imagem": "https://m.media-amazon.com/images/I/61ry7KsRfIS._AC_SL1000_.jpg"
+  },
+  {
+    "titulo": "Homem de ferro 3",
+    "sinopse": "Tony Stark enfrenta um inimigo misterioso, o Mandarim, e precisa reconstruir sua vida e sua armadura depois de perder quase tudo.",
+    "genero": "Ação, Ficção científica",
+    "ano_lancamento": 2015,
+    "duracao": "3 horas",
+    "nota": 5.0,
+    "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFplKhdTvQOaI5KtsUcPvYEMP6IIyZaLF7-mSPh0klgA&s=10"
+  },
+  {
+    "titulo": "Vingadores",
+    "sinopse": "Nick Fury reúne os maiores heróis da Terra para impedir que Loki e um exército alienígena dominem o planeta.",
+    "genero": "Ação, Aventura",
+    "ano_lancamento": 2012,
+    "duracao": "3 horas",
+    "nota": 5.0,
+    "imagem": "https://br.web.img3.acsta.net/c_310_420/medias/nmedia/18/89/43/82/20052140.jpg"
+  },
+  {
+    "titulo": "Eu sou o Rocky",
+    "sinopse": "A trajetória do boxeador Rocky contada a partir de sua luta para provar o próprio valor dentro e fora dos ringues.",
+    "genero": "Drama, Esporte",
+    "ano_lancamento": 2026,
+    "duracao": "2,8 horas",
+    "nota": 5.0,
+    "imagem": "https://ingresso-a.akamaihd.net/prd/img/movie/eu-sou-o-rocky/95f4371b-f598-41f3-a856-37dcff07c18a.webp"
+  },
+  {
+    "titulo": "A Forja",
+    "sinopse": "Um jovem sem rumo após o ensino médio recebe a mentoria de um empresário cristão e descobre um novo propósito para sua vida.",
+    "genero": "Drama",
+    "ano_lancamento": 2024,
+    "duracao": "2 horas",
+    "nota": 5.0,
+    "imagem": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjPPkghzoLA4691JFOnB1ep4Mt4C_EG6cuLdD-cDJDEQ&s"
+  },
+  {
+    "titulo": "Velozes e Furiosos 10",
+    "sinopse": "Dom Toretto e sua família são perseguidos por Dante, um vilão movido por vingança ligado ao passado do grupo.",
+    "genero": "Ação",
+    "ano_lancamento": 2023,
+    "duracao": "3 horas",
+    "nota": 5.0,
+    "imagem": "https://br.web.img2.acsta.net/pictures/23/05/16/22/53/0156803.jpg"
+  },
+  {
+    "titulo": "Toy Story",
+    "sinopse": "Os brinquedos de Andy ganham vida quando ninguém está olhando, e o cowboy Woody sente ciúmes do novo astronauta Buzz Lightyear.",
+    "genero": "Animação, Comédia",
+    "ano_lancamento": 1995,
+    "duracao": "1h21min",
+    "nota": 4.8,
+    "imagem": "/static/filmes/posters/toy-story.png"
+  },
+  {
+    "titulo": "Interestelar",
+    "sinopse": "Com a Terra à beira do colapso, um grupo de astronautas atravessa um buraco de minhoca em busca de um novo lar para a humanidade.",
+    "genero": "Ficção científica, Drama",
+    "ano_lancamento": 2014,
+    "duracao": "2h49min",
+    "nota": 4.9,
+    "imagem": "/static/filmes/posters/interestelar.png"
+  },
+  {
+    "titulo": "O Rei Leão",
+    "sinopse": "O jovem leão Simba foge após a morte do pai e precisa aceitar seu destino para retomar seu lugar como rei.",
+    "genero": "Animação, Musical",
+    "ano_lancamento": 1994,
+    "duracao": "1h28min",
+    "nota": 4.9,
+    "imagem": "/static/filmes/posters/o-rei-leao.png"
+  },
+  {
+    "titulo": "Matrix",
+    "sinopse": "O hacker Neo descobre que a realidade é uma simulação controlada por máquinas e se junta à resistência humana.",
+    "genero": "Ação, Ficção científica",
+    "ano_lancamento": 1999,
+    "duracao": "2h16min",
+    "nota": 4.7,
+    "imagem": "/static/filmes/posters/matrix.png"
+  },
+  {
+    "titulo": "Divertida Mente",
+    "sinopse": "As emoções de Riley — Alegria, Tristeza, Raiva, Medo e Nojinho — tentam guiá-la durante a mudança para uma nova cidade.",
+    "genero": "Animação, Família",
+    "ano_lancamento": 2015,
+    "duracao": "1h35min",
+    "nota": 4.6,
+    "imagem": "/static/filmes/posters/divertida-mente.png"
+  }
+]
