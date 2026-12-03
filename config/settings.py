@@ -30,7 +30,8 @@ SECRET_KEY = os.getenv("SECRET_KEY") or os.getenv(
 )
 DEBUG = env_bool("DEBUG", env_bool("DJANGO_DEBUG", True))
 ALLOWED_HOSTS = env_lista(
-    "DJANGO_ALLOWED_HOSTS", "localhost,127.0.0.1,.up.railway.app"
+    "DJANGO_ALLOWED_HOSTS",
+    "localhost,127.0.0.1,.up.railway.app,healthcheck.railway.app",
 )
 CSRF_TRUSTED_ORIGINS = env_lista(
     "CSRF_TRUSTED_ORIGINS", "https://*.up.railway.app"
