@@ -87,7 +87,7 @@ filmes/
   management/commands/importar_filmes.py
   migrations/0002_carregar_filmes.py   (carga inicial)
   dados/filmes_seed.json
-  migrations/0003_troca_filmes_extras.py
+  migrations/0003 e 0004 (trocas do catálogo)
   tests/
 .github/workflows/ci.yml   testes em master/dev + build na master
 ```

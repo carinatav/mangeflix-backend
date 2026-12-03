@@ -10,6 +10,8 @@ class FilmesApiTests(APITestCase):
     def test_filmes_novos_no_catalogo(self):
         titulos = set(Filme.objects.values_list("titulo", flat=True))
         self.assertIn("Se Beber, Não Case!", titulos)
+        self.assertIn("As Branquelas", titulos)
+        self.assertNotIn("After", titulos)
         self.assertNotIn("Matrix", titulos)
 
     def test_catalogo_tem_pelo_menos_10_filmes(self):
