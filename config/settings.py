@@ -8,6 +8,7 @@ import os
 from datetime import timedelta
 from pathlib import Path
 
+import dj_database_url
 from dotenv import load_dotenv
 
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -22,9 +23,18 @@ def env_lista(nome: str, padrao: str = "") -> list[str]:
     return [item.strip() for item in os.getenv(nome, padrao).split(",") if item.strip()]
 
 
-SECRET_KEY = os.getenv("DJANGO_SECRET_KEY", "dev-inseguro-troque-no-arquivo-env")
-DEBUG = env_bool("DJANGO_DEBUG", True)
-ALLOWED_HOSTS = env_lista("DJANGO_ALLOWED_HOSTS", "*")
+# Na Railway use SECRET_KEY / DEBUG (nomes do tutorial); localmente os nomes
+# DJANGO_* do .env continuam funcionando.
+SECRET_KEY = os.getenv("SECRET_KEY") or os.getenv(
+    "DJANGO_SECRET_KEY", "dev-inseguro-troque-no-arquivo-env"
+)
+DEBUG = env_bool("DEBUG", env_bool("DJANGO_DEBUG", True))
+ALLOWED_HOSTS = env_lista(
+    "DJANGO_ALLOWED_HOSTS", "localhost,127.0.0.1,.up.railway.app"
+)
+CSRF_TRUSTED_ORIGINS = env_lista(
+    "CSRF_TRUSTED_ORIGINS", "https://*.up.railway.app"
+)
 
 INSTALLED_APPS = [
     "django.contrib.admin",
@@ -73,12 +83,13 @@ TEMPLATES = [
 
 WSGI_APPLICATION = "config.wsgi.application"
 
-# Banco de dados SQLite (requisito do projeto mobile)
+# Banco: se DATABASE_URL existir (Neon/PostgreSQL na Railway) usa PostgreSQL;
+# caso contrário, usa o SQLite local.
 DATABASES = {
-    "default": {
-        "ENGINE": "django.db.backends.sqlite3",
-        "NAME": BASE_DIR / os.getenv("DJANGO_DB_NAME", "db.sqlite3"),
-    }
+    "default": dj_database_url.config(
+        default=f"sqlite:///{BASE_DIR / os.getenv('DJANGO_DB_NAME', 'db.sqlite3')}",
+        conn_max_age=600,
+    )
 }
 
 AUTH_PASSWORD_VALIDATORS = [
@@ -96,6 +107,17 @@ USE_TZ = True
 STATIC_URL = "static/"
 STATIC_ROOT = BASE_DIR / "staticfiles"
 WHITENOISE_USE_FINDERS = True
+STORAGES = {
+    "default": {
+        "BACKEND": "django.core.files.storage.FileSystemStorage",
+    },
+    "staticfiles": {
+        "BACKEND": "whitenoise.storage.CompressedManifestStaticFilesStorage",
+    },
+}
+
+# Atrás do proxy HTTPS da Railway
+SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")
 
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 
